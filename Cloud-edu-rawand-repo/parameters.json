@@ -1,0 +1,62 @@
+{
+    "env": {
+        "SB": "SB",
+        "DEV": "D",
+        "TEST": "T",
+        "PROD": "P"
+    },
+    "subscription_id": {
+        "SB": "64c7e3de-eb49-4deb-9952-979724c9dba2",
+        "DEV": "",
+        "TEST": "",
+        "PROD": "00000000-1111-2222-3333-ffffffffffff"
+    },
+    "string_variable": {
+        "SB": "value_in_sandbox_dls",
+        "PROD": "value_in_prod_dls"
+    },
+    "bool_variable": {
+        "SB": "false",
+        "PROD": "true"
+    },
+    "number_variable": {
+        "SB": 0,
+        "PROD": 3
+    },
+    "list_variable": {
+        "SB": [
+            "First SB item"
+        ],
+        "PROD": [
+            "First PROD item",
+            "Second PROD item",
+            "Third PROD item"
+        ]
+    },
+
+    "primary_location": {
+        "SB": "swedencentral",
+        "DEV": "D",
+        "TEST": "T",
+        "PROD": "P"
+    },
+
+    "rg_name": {
+        "SB": "cloud_sb_rawand",
+        "DEV": "cloud_dev_rawand",
+        "TEST": "cloud_test_rawand",
+        "PROD": "cloud_prod_rawand"
+    },
+    
+
+      "location": {
+        "SB": "swedencentral",
+        "DEV": "D",
+        "TEST": "T",
+        "PROD": "P"
+    }
+
+}
+
+
+

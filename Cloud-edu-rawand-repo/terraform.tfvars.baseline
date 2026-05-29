@@ -1,0 +1,23 @@
+# this file contains the mapping from parameters.json to variables.tf
+env = "$env"
+subscription_id = "$subscription_id"
+
+
+
+
+#  _________________________________________________
+# / below are the example variables which have been \
+# \ defined in variables.tf and parameters.json     /
+#  -------------------------------------------------
+#         \   ^__^
+#          \  (oo)\_______
+#             (__)\       )\/\
+#                 ||----w |
+#                 ||     ||
+string_variable = "$string_variable" # String variable parameters must be enclosed in "quotes"
+bool_variable = $bool_variable       # Bool variables should not be enclosed in quotes
+number_variable = $number_variable   # Number variables should not be enclosed in quotes
+list_variable = $list_variable       # List variables should not be enclosed in quotes
+rg_name = "$rg_name"
+
+
